@@ -93,7 +93,7 @@ Within the agricultural use case, audio classification is intended to help recog
 
 ## Preview
 
-### Monitoring Dashboard
+### Thunder Dashboard
 
 <p align="center">
   <strong>Normal State — No Active Warning</strong><br>
